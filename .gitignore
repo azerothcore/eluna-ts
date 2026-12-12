@@ -1,7 +1,5 @@
 node_modules
 /var/*
-/modules/*
-!/modules/eluna-ts-mod-skeleton
 /dist/*
 !/dist/@azerothcore
 .env
