@@ -32,5 +32,6 @@ program.command("build:lib").action(() => {
 try {
   program.parse();
 } catch (e) {
-  console.error("Failed")
+  console.error("Failed");
+  process.exitCode = 1;
 }
