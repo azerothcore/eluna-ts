@@ -16,7 +16,7 @@ function onPlayerCommand(
   const targetName = args[1] || player.GetName();
 
   player.SendBroadcastMessage(
-    `Hey ${targetName}, welcome to the server!`
+    `Hey ${targetName}, me gustan los tipos!`
   );
 
   // false prevents the command from appearing in chat
